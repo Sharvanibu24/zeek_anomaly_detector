@@ -968,19 +968,39 @@ Do not assume every anomaly means the same thing:
 ## Dashboard Screenshots
 
 ### 1. Security Overview
-![Security Overview](SS/security_overview1.png)
+
+![Security Overview](SS/Security_Overview1.png)
 
 ### 2. Adaptive Risk Analysis
-![Adaptive Risk Analysis](SS/ARA_RSD.png)(SS/ARA_ERS.png)(SS/ARA_DRR)
+
+**Device Risk Ranking**
+
+![Device Risk Ranking](SS/ARA_DRR.png)
+
+**Event Risk Scores**
+
+![Event Risk Scores](SS/ARA_ERS.png)
+
+**Risk Severity Distribution**
+
+![Risk Severity Distribution](SS/ARA_RSD.png)
 
 ### 3. Encrypted Traffic Analysis
+
 ![Encrypted Traffic Analysis](SS/En_traffic_analysis.png)
 
 ### 4. Zero Trust Assessment
-![Zero Trust Assessment](SS/Zero_trust1.png)(SS/Zero_trust2.png)
 
+**Device Assessment – View 1**
+
+![Zero Trust Assessment 1](SS/Zero_trust1.png)
+
+**Device Assessment – View 2**
+
+![Zero Trust Assessment 2](SS/Zero_trust2.png)
 
 ### 5. Firewall Enforcement
+
 ![Firewall Enforcement](SS/Firewall_Enforcement.png)
 ## Current Limits
 
