@@ -133,7 +133,7 @@ elif page == "Zero Trust Assessment":
 
         st.subheader("Device Assessment Details")
         st.dataframe( 
-           risk_df,
+           zt_df,
            use_container_width=True,
            hide_index=True,
            height=400
