@@ -965,6 +965,23 @@ Do not assume every anomaly means the same thing:
 - In `weird.log` or `notice.log`, it usually means high-priority events or rare protocol/parser observations.
 - In inventory logs, it usually means novelty or environmental drift.
 
+## Dashboard Screenshots
+
+### 1. Security Overview
+![Security Overview](SS/security_overview1.png)
+
+### 2. Adaptive Risk Analysis
+![Adaptive Risk Analysis](SS/ARA_RSD.png)(SS/ARA_ERS.png)(SS/ARA_DRR)
+
+### 3. Encrypted Traffic Analysis
+![Encrypted Traffic Analysis](SS/En_traffic_analysis.png)
+
+### 4. Zero Trust Assessment
+![Zero Trust Assessment](SS/Zero_trust1.png)(SS/Zero_trust2.png)
+
+
+### 5. Firewall Enforcement
+![Firewall Enforcement](SS/Firewall_Enforcement.png)
 ## Current Limits
 
 - Scores are per-log rankings, not globally calibrated risk scores.
