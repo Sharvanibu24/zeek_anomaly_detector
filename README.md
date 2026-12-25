@@ -1,3 +1,67 @@
+# AI-Driven Next-Generation Firewall for Encrypted Traffic
+
+An academic cybersecurity project that combines network anomaly detection, adaptive risk scoring, TLS metadata analysis, Zero Trust assessment, and simulated firewall enforcement.
+
+## Project Overview
+
+This prototype analyzes network traffic using Zeek and an anomaly detection engine. It assigns adaptive risk scores to detected events, evaluates device trust, and generates firewall enforcement decisions.
+
+## Architecture
+
+1. **Network Monitoring:** Zeek captures network traffic and generates logs.
+2. **Anomaly Detection:** Identifies unusual network events.
+3. **Adaptive Risk Scoring:** Assigns risk scores based on detected events and heuristics.
+4. **Encrypted Traffic Analysis:** Examines TLS metadata without decrypting encrypted payloads.
+5. **Zero Trust Assessment:** Evaluates device authentication, authorization, and trust.
+6. **Unified Decision Engine:** Combines network risk and device trust decisions.
+7. **Firewall Enforcement:** Generates simulated permit, review, and block actions.
+8. **Security Dashboard:** Displays security results using Streamlit.
+
+## Technologies Used
+
+- Python
+- Zeek
+- Streamlit
+- Pandas
+- JSON
+- Git and GitHub
+
+## Running the Project
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the analysis pipeline:
+
+```bash
+python zeek_anomaly_detector.py -d . -a 10 -D results.csv -J summary.json -P report.pdf
+python tls_traffic_analyzer.py
+python adaptive_risk_engine.py
+python zero_trust_engine.py
+python unified_decision_engine.py
+python firewall_enforcement.py
+```
+
+Start the dashboard:
+
+```bash
+streamlit run app.py
+```
+
+## Important Limitations
+
+- Adaptive risk scoring uses custom rule-based heuristics.
+- Zero Trust device profiles are simulated.
+- Firewall enforcement is simulated and does not modify actual firewall rules.
+- TLS analysis uses available Zeek metadata and does not decrypt traffic.
+- Results depend on the available network capture data.
+
+## Project Status
+
+Academic prototype developed for M.Tech Cybersecurity.
 # zeek_anomaly_detector
 [![Docker Image CI](https://github.com/stratosphereips/zeek_anomaly_detector/actions/workflows/docker-image.yml/badge.svg)](https://github.com/stratosphereips/zeek_anomaly_detector/actions/workflows/docker-image.yml)
 [![Python Checks](https://github.com/stratosphereips/zeek_anomaly_detector/actions/workflows/python-checks.yml/badge.svg)](https://github.com/stratosphereips/zeek_anomaly_detector/actions/workflows/python-checks.yml)

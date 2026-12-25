@@ -1,0 +1,41 @@
+[
+    {
+        "device_id": "DEVICE_001",
+        "authenticated": true,
+        "authorized": true,
+        "trusted": true,
+        "access_decision": "ALLOW",
+        "reasons": []
+    },
+    {
+        "device_id": "DEVICE_002",
+        "authenticated": true,
+        "authorized": false,
+        "trusted": true,
+        "access_decision": "DENY",
+        "reasons": [
+            "Device is not authorized"
+        ]
+    },
+    {
+        "device_id": "DEVICE_003",
+        "authenticated": false,
+        "authorized": true,
+        "trusted": false,
+        "access_decision": "DENY",
+        "reasons": [
+            "Device authentication failed",
+            "Device trust verification failed"
+        ]
+    },
+    {
+        "device_id": "DEVICE_004",
+        "authenticated": true,
+        "authorized": true,
+        "trusted": false,
+        "access_decision": "DENY",
+        "reasons": [
+            "Device trust verification failed"
+        ]
+    }
+]

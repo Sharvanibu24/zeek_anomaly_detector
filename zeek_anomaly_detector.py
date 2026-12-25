@@ -238,11 +238,25 @@ def numeric_series(df, column, default=0.0):
         return pd.Series(default, index=df.index, dtype=float)
     return pd.to_numeric(df[column].replace(['-', '(empty)'], 0), errors='coerce').fillna(default)
 
-
 def bool_series(df, column):
     if column not in df.columns:
         return pd.Series(0.0, index=df.index, dtype=float)
-    return df[column].fillna(False).astype(float)
+
+    values = df[column].astype("string").str.strip().str.lower()
+
+    boolean_map = {
+        't': 1.0,
+        'true': 1.0,
+        '1': 1.0,
+        'f': 0.0,
+        'false': 0.0,
+        '0': 0.0,
+        '-': 0.0,
+        '(empty)': 0.0,
+        '': 0.0
+    }
+
+    return values.map(boolean_map).fillna(0.0).astype(float)
 
 
 def list_length_series(df, column):

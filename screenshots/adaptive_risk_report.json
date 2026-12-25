@@ -1,0 +1,57 @@
+[
+    {
+        "source_ip": "10.0.2.15",
+        "destination_ip": "49.205.72.130",
+        "event": "bad_UDP_checksum",
+        "original_anomaly_score": "140.78996072223978",
+        "risk_score": 25,
+        "severity": "MEDIUM",
+        "tls_metadata_matches": 0,
+        "reasons": [
+            "Flagged by original anomaly detector",
+            "Checksum anomaly observed"
+        ]
+    },
+    {
+        "source_ip": "fd17:625c:f037:2:15ab:6e02:bac7:b23e",
+        "destination_ip": "2606:4700:10::ac42:93f3",
+        "event": "bad_TCP_checksum",
+        "original_anomaly_score": "444.6739764335717",
+        "risk_score": 45,
+        "severity": "MEDIUM",
+        "tls_metadata_matches": 1,
+        "reasons": [
+            "Flagged by original anomaly detector",
+            "Checksum anomaly observed",
+            "Multiple flagged events from same source"
+        ]
+    },
+    {
+        "source_ip": "fd17:625c:f037:2:15ab:6e02:bac7:b23e",
+        "destination_ip": "2606:4700:10::ac42:93f3",
+        "event": "active_connection_reuse",
+        "original_anomaly_score": "443.98082925301173",
+        "risk_score": 60,
+        "severity": "HIGH",
+        "tls_metadata_matches": 1,
+        "reasons": [
+            "Flagged by original anomaly detector",
+            "Unusual connection reuse observed",
+            "Multiple flagged events from same source"
+        ]
+    },
+    {
+        "source_ip": "fd17:625c:f037:2:15ab:6e02:bac7:b23e",
+        "destination_ip": "2001:4860:4829:7700::",
+        "event": "active_connection_reuse",
+        "original_anomaly_score": "443.98082925301173",
+        "risk_score": 60,
+        "severity": "HIGH",
+        "tls_metadata_matches": 0,
+        "reasons": [
+            "Flagged by original anomaly detector",
+            "Unusual connection reuse observed",
+            "Multiple flagged events from same source"
+        ]
+    }
+]

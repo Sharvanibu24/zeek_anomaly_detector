@@ -1,3 +1,5 @@
 zat
 pyod
 matplotlib
+pandas
+streamlit

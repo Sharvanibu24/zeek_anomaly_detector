@@ -1,7 +1,24 @@
-*.ipynb
-*.log
-*.swp
-.DS_store
+# Python environment and cache
+venv/
 __pycache__/
+*.pyc
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.ipynb
+
+# Backup files
+*_backup.py
+*_current_backup.py
+*_pre_zt.py
+*_v1.py
+*.bak
+
+# Generated files
 zeek-anomaly-detector.sh
 pdf-outputs-results/
+
+# OS files
+.DS_Store

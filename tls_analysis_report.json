@@ -1,0 +1,15 @@
+[
+    {
+        "source_ip": "fd17:625c:f037:2:15ab:6e02:bac7:b23e",
+        "destination_ip": "2001:4860:4827:7700::",
+        "destination_port": "443",
+        "tls_version": "TLSv13",
+        "cipher_suite": "TLS_AES_256_GCM_SHA384",
+        "curve": "X25519MLKEM768",
+        "server_name": "-",
+        "session_resumed": "F",
+        "findings": [
+            "SNI information unavailable"
+        ]
+    }
+]

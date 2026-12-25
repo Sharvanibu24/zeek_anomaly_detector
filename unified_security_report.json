@@ -1,0 +1,55 @@
+[
+    {
+        "device_id": "DEVICE_001",
+        "source_ip": "fd17:625c:f037:2:15ab:6e02:bac7:b23e",
+        "authenticated": true,
+        "authorized": true,
+        "trusted": true,
+        "network_risk_score": 50,
+        "matched_network_events": 3,
+        "access_decision": "REVIEW",
+        "reasons": [
+            "Network risk score requires investigation"
+        ]
+    },
+    {
+        "device_id": "DEVICE_002",
+        "source_ip": "192.0.2.20",
+        "authenticated": true,
+        "authorized": false,
+        "trusted": true,
+        "network_risk_score": null,
+        "matched_network_events": 0,
+        "access_decision": "DENY",
+        "reasons": [
+            "Device is not authorized"
+        ]
+    },
+    {
+        "device_id": "DEVICE_003",
+        "source_ip": "192.0.2.30",
+        "authenticated": false,
+        "authorized": true,
+        "trusted": false,
+        "network_risk_score": null,
+        "matched_network_events": 0,
+        "access_decision": "DENY",
+        "reasons": [
+            "Authentication failed",
+            "Device is not trusted"
+        ]
+    },
+    {
+        "device_id": "DEVICE_004",
+        "source_ip": "192.0.2.40",
+        "authenticated": true,
+        "authorized": true,
+        "trusted": false,
+        "network_risk_score": null,
+        "matched_network_events": 0,
+        "access_decision": "DENY",
+        "reasons": [
+            "Device is not trusted"
+        ]
+    }
+]
